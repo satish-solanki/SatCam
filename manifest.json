@@ -1,0 +1,16 @@
+{
+  "short_name": "GeoSnap",
+  "name": "GeoSnap Camera",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3687/3687412.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#09090b",
+  "orientation": "portrait"
+}

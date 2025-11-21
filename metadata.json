@@ -1,0 +1,8 @@
+{
+  "name": "GeoSnap",
+  "description": "A smart camera application that stamps photos with GPS location and time and compresses them for storage.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
